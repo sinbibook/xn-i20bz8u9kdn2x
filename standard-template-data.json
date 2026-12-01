@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.0.0",
-    "generatedAt": "2026-12-01T07:34:35.391116419Z",
+    "version": "1.1.0",
+    "generatedAt": "2026-12-01T07:35:49.121468604Z",
     "templateType": "trip_d2",
     "propertyId": "279bcf32-3bf3-43d3-9ac5-5e707c5089b5",
     "homepageId": "01a21742-832a-7e2d-8d92-2e628ff65520"
@@ -2205,7 +2205,6 @@
       "roomtypes": [
         {
           "id": "8022e67e-47cb-4798-a94d-3fd8f07fcc94",
-          "name": "햇살(독채, 사계절 개별바베큐)",
           "images": [
             {
               "id": "01a21742-bfcc-7cb6-8501-a8566f6f3280",
@@ -2411,7 +2410,6 @@
         },
         {
           "id": "cc9a463d-343a-4d85-b3f9-dc844a2d6703",
-          "name": "봄날(독채, 사계절 개별바베큐)",
           "images": [
             {
               "id": "01a21742-c0b8-7c21-a8aa-c6eca31e7600",
